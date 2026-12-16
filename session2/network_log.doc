@@ -1,0 +1,86 @@
+NETWORK LOG
+===========
+
+Note: The DNS address entries below are illustrative examples for formatting.
+Run `nslookup <domain>` on your own computer and replace these entries with
+the actual output before submitting. DNS answers can vary by location and time.
+
+
+ TASK 1. NSLOOKUP OUTPUT
+------------------
+
+Domain: example.com
+Command: nslookup example.com
+Server: (your DNS server)
+Address: (your DNS server address)
+
+Name: example.com
+Address: 93.184.216.34 (IPv4)
+
+Domain: www.wikipedia.org
+Command: nslookup www.wikipedia.org
+Server: (your DNS server)
+Address: (your DNS server address)
+
+Name: www.wikipedia.org
+Address: 208.80.154.224 (IPv4)
+
+Domain: www.yahoo.com
+Command: nslookup www.yahoo.com
+Server: (your DNS server)
+Address: 98.137.11.163 (IPv4)
+
+Domain: www.eci.gov.in
+Command: nslookup www.eci.gov.in
+Server: (your DNS server)
+Address: (replace with the address shown by nslookup) (IPv4 or IPv6)
+
+Domain: python.org
+Command: nslookup python.org
+Server: (your DNS server)
+Address: 151.101.0.223 (IPv4)
+
+
+TASK 2. DNS HIERARCHY
+----------------
+
+example.com: . -> .com -> example.com
+www.wikipedia.org: . -> .org -> wikipedia.org -> www.wikipedia.org
+www.yahoo.com: . -> .com -> yahoo.com -> www.yahoo.com
+www.eci.gov.in: . -> .in -> gov.in -> eci.gov.in -> www.eci.gov.in
+python.org: . -> .org -> python.org
+
+
+TASK 3. NETWORK TAB REQUESTS
+-----------------------
+
+Website used for this example: https://httpbin.org
+The rows below are example entries. Capture your own rows in browser
+Developer Tools (F12 -> Network -> reload) and replace them if they differ.
+
++----------------+--------+--------+----------+
+| Name           | Method | Status | Type     |
++----------------+--------+--------+----------+
+| /              | GET    | 200    | document |
+| /status/404    | GET    | 404    | document |
+| /image/png     | GET    | 200    | png      |
++----------------+--------+--------+----------+
+
+
+TASK 4. TIFFIN NETWORK MAP
+---------------------
+
++--------------------------------------+----------+-------------+
+| Scenario                             | Protocol | Status Code |
++--------------------------------------+----------+-------------+
+| Open menu page                       | HTTPS    | 200         |
+| Open a deleted meal page             | HTTPS    | 404         |
+| Place an order while server crashes  | HTTPS    | 500         |
+| Send the confirmation email          | SMTP     | none        |
+| Upload meal photos                   | FTP      | none        |
++--------------------------------------+----------+-------------+
+
+End of network log.
+
+
+

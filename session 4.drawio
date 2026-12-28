@@ -1,3 +1,9 @@
+session 4
+
+task 1 <p>Create 'tiffin_board.drawio' in Draw.io with a Kanban board of three columns named To Do, In Progress and Done, holding eight user stories for your tiffin app written
+as 'As a ..., I want ... so that ...', with five in To Do, two in In Progress and one in Done. Hint: Draw one card, then press Ctrl+D to duplicate it and edit the text. 
+Constraint: Every story must be about a different feature of your app.</p>
+
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net" modified="2026-12-24T08:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
   <diagram id="kanban_board" name="Kanban Board">
